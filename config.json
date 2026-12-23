@@ -3,7 +3,7 @@
   "auto_update_urls": true,
   "telegram_changelog": "full",
   "patch_repos": {
-    "com.google.android.youtube": {"name": "youtube", "repo": "MorpheApp/morphe-patches", "branch": "dev", "apkmirror_path": "google-inc/youtube", "display_name": "YouTube"},
+    "com.google.android.youtube": {"name": "youtube", "repo": "MorpheApp/morphe-patches", "branch": "dev", "apkmirror_path": "google-inc/youtube", "display_name": "YouTube", "extra_patches": {"MorpheApp/morphe-patches": ["Clone app"]}, "patch_options": {"Clone app": {"packageName": "app.morphe.android.youtube"}}},
     "com.google.android.apps.youtube.music": {"name": "ytmusic", "repo": "MorpheApp/morphe-patches", "branch": "main", "apkmirror_path": "google-inc/youtube-music", "display_name": "YouTube Music"},
     "com.reddit.frontpage": {"name": "reddit", "repo": "MorpheApp/morphe-patches", "branch": "main", "apkmirror_path": "redditinc/reddit", "display_name": "Reddit"},
     "com.sofascore.results": {"name": "sofascore", "repo": "heval99/Heval-Morphe-Patches", "branch": "main", "apkmirror_path": "sofascore/soccer-scores-and-sports-livescore-sofascore", "display_name": "Sofascore"},
